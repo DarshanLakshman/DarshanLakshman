@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Project Euler[https://projecteuler.net/profile/00144.png]
+![Project Euler](https://projecteuler.net/profile/00144.png)
 
 <!--
 **DarshanLakshman/DarshanLakshman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
