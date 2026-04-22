@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello 👋
 
 ![Project Euler](https://projecteuler.net/profile/00144.png)
 
